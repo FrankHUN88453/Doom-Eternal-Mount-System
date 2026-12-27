@@ -30,11 +30,13 @@ A mod for DOOM Eternal that mounts other games: it reads the files of a game you
 
 ## Usage
 
+Installed games are found automatically through Steam, no launch option is needed.
+
 | | |
 |---|---|
 | Main menu | Custom Maps |
-| Launch option | `+mount quake3` |
 | Console | `map q3dm1`, `mount_status` for the settings |
+| Launch option | `+nomount` keeps DOOM Eternal original |
 
 Single player only. It is not made for DOOM Eternal's online modes.
 
